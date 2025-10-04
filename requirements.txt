@@ -1,0 +1,9 @@
+pandas
+pandasql
+numpy
+matplotlib
+jupyter
+seaborn
+rich
+joblib
+prophet
