@@ -49,7 +49,7 @@ Para reproduzir todos os resultados, desde a criação dos dados até a limpeza 
 ### 1. Clonar o Repositório
 
 ```bash
-git clone <URL_DO_SEU_REPOSITÓRIO>
+git clone https://github.com/RenanZago/Teste_Analytics_RenanZago.git
 cd Teste_Analytics_RenanZago
 ```
 
